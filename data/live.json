@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-09T12:32:56.489842Z",
+  "updatedAt": "2026-12-10T15:12:50.554458Z",
   "prices": {
     "2802.HK": {
-      "price": 6.085,
-      "prev": 6.095,
+      "price": 6.115,
+      "prev": 6.08,
       "time": null
     },
     "3416.HK": {
-      "price": 7.285,
-      "prev": 7.295,
+      "price": 7.315,
+      "prev": 7.285,
       "time": null
     },
     "^HSCE": {
-      "price": 7518.9502,
-      "prev": 7552.3198,
+      "price": 7541.4102,
+      "prev": 7518.9502,
       "time": null
     }
   }
